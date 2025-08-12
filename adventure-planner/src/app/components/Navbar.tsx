@@ -1,0 +1,12 @@
+import Link from "next/link";
+
+export default function Navbar() {
+    return (
+        <nav className="bg-white shadow p-4 flex space-x-6">
+            <Link href="/" className="text-blue-600 hover:underline">
+                Home
+            </Link>
+            <Link href="/about" className="text-blue-600 hover:underline">About</Link>
+        </nav>
+    )
+}
